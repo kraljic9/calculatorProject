@@ -74,3 +74,14 @@ multiple.addEventListener("click", function () {
   multipleBtnClicked = true;
   devideBtnClicked = false;
 });
+
+devide.addEventListener("click", function () {
+  a = mainInput.innerHTML;
+  topInput.innerHTML = a;
+  mainInput.innerHTML = "";
+  console.log(a);
+  plusBtnClicked = false;
+  minusBtnClicked = false;
+  multipleBtnClicked = false;
+  devideBtnClicked = true;
+});
