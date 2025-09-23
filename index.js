@@ -85,3 +85,27 @@ devide.addEventListener("click", function () {
   multipleBtnClicked = false;
   devideBtnClicked = true;
 });
+
+equal.addEventListener("click", function () {
+  b = mainInput.innerHTML;
+  aNum = Number(a);
+  bNum = Number(b);
+
+  if (plusBtnClicked === true) {
+    result = aNum + bNum;
+    mainInput.innerHTML = result;
+  } else if (minusBtnClicked === true) {
+    result = aNum - bNum;
+    mainInput.innerHTML = result;
+  } else if (multipleBtnClicked === true) {
+    result = aNum * bNum;
+    mainInput.innerHTML = result;
+  } else if (devideBtnClicked === true) {
+    result = aNum / bNum;
+    mainInput.innerHTML = result;
+  }
+
+  console.log(a);
+  console.log(b);
+  console.log(result);
+});
