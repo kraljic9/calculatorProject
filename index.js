@@ -41,3 +41,25 @@ clear.addEventListener("click", function () {
   b = 0;
   result = 0;
 });
+
+plus.addEventListener("click", function () {
+  a = mainInput.innerHTML;
+  topInput.innerHTML = a;
+  mainInput.innerHTML = "";
+  console.log(a);
+  plusBtnClicked = true;
+  minusBtnClicked = false;
+  multipleBtnClicked = false;
+  devideBtnClicked = false;
+});
+
+minus.addEventListener("click", function () {
+  a = mainInput.innerHTML;
+  topInput.innerHTML = a;
+  mainInput.innerHTML = "";
+  console.log(a);
+  plusBtnClicked = false;
+  minusBtnClicked = true;
+  multipleBtnClicked = false;
+  devideBtnClicked = false;
+});
